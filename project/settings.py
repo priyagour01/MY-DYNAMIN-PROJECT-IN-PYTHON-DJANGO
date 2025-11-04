@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-$(03=!^e5y*3m%q02@8@!84e!cijcv_y5_6wc04pa4g4z4jh5w
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['my-dynamin-project-in-python-django.onrender.com']
 
 
 # Application definition
